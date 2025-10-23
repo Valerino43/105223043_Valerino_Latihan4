@@ -1,0 +1,104 @@
+* {
+      box-sizing: border-box;
+      font-family: 'Inter', sans-serif;
+    }
+
+    body {
+      margin: 50px;
+      padding: 0;
+      background-color: #3C467B;
+      color: #0b1221;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+.contact-container {
+      background-color: #ffffff;
+      display: flex;
+      max-width: 1000px;
+      width: 90%;
+      border-radius: 20px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+      overflow: hidden;
+    }
+
+    .contact-info {
+      flex: 1;
+      padding: 60px 50px;
+      background-color: #f7f9fc;
+    }
+
+    .contact-info h2 {
+      font-size: 34px;
+      margin: 10px 0;
+    }
+
+    .contact-info p {
+      color: #555;
+      line-height: 1.6;
+      margin-bottom: 30px;
+    }
+
+    .contact-info .label {
+      color: #888;
+      font-size: 13px;
+      margin-bottom: 5px;
+      letter-spacing: 1px;
+    }
+
+    .contact-info .email, .contact-info .phone {
+      display: flex;
+      align-items: center;
+      margin-bottom: 15px;
+      font-size: 15px;
+      color: #333;
+    }
+
+    .contact-info .email i,
+    .contact-info .phone i {
+      font-size: 22px;
+      color: #007bff;
+      margin-right: 10px;
+    }
+
+    .contact-form {
+      flex: 1;
+      padding: 60px 50px;
+    }
+
+    .contact-form input,
+    .contact-form select,
+    .contact-form textarea {
+      width: 100%;
+      padding: 12px 15px;
+      margin-bottom: 15px;
+      border-radius: 10px;
+      border: 1px solid #ddd;
+      font-size: 14px;
+      background-color: #f8f9fb;
+    }
+
+    .contact-form textarea {
+      resize: none;
+      height: 100px;
+    }
+
+    .contact-form button {
+      width: 100%;
+      padding: 14px;
+      background-color: #3C467B;
+      color: #fff;
+      border: none;
+      border-radius: 25px;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .contact-form button:hover {
+      background-color: #005ec4;
+    }
+
